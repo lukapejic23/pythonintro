@@ -1,0 +1,441 @@
+// Personal Transaction Tracker & Budgeting Dashboard — data model.
+//
+// Money is always stored as an integer in the currency's minor unit
+// (cents) to avoid floating point drift. Sign convention: expenses are
+// negative, income/refunds are positive, consistently, for every
+// transaction regardless of type.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// ---------------------------------------------------------------------------
+// Accounts
+// ---------------------------------------------------------------------------
+
+enum AccountType {
+  CURRENT
+  SAVINGS
+  CREDIT_CARD
+  INVESTMENT
+  CASH
+  OTHER
+}
+
+model Account {
+  id                 String   @id @default(cuid())
+  name               String
+  institution        String
+  type               AccountType
+  currency           String // ISO 4217 code
+  openingBalance     Int      @default(0) // minor units, in account currency
+  accountNumberMasked String? // only the masked form is ever persisted
+  isActive           Boolean  @default(true)
+  isDemo             Boolean  @default(false)
+  color              String? // UI accent color
+  sortOrder          Int      @default(0)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  transactions   Transaction[]
+  importBatches  ImportBatch[]
+  importProfiles ImportProfile[]
+  reconciliations Reconciliation[]
+  recurringSeries RecurringSeries[]
+
+  @@index([currency])
+}
+
+// ---------------------------------------------------------------------------
+// Categories
+// ---------------------------------------------------------------------------
+
+enum CategoryKind {
+  EXPENSE
+  INCOME
+  TRANSFER
+}
+
+model Category {
+  id        String   @id @default(cuid())
+  name      String
+  kind      CategoryKind @default(EXPENSE)
+  parentId  String?
+  parent    Category?  @relation("CategoryToSubcategory", fields: [parentId], references: [id], onDelete: Cascade)
+  children  Category[] @relation("CategoryToSubcategory")
+  icon      String?
+  color     String?
+  isDefault Boolean  @default(false)
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  transactions Transaction[]
+  budgets      Budget[]
+  rules        Rule[]
+  recurring    RecurringSeries[]
+
+  @@index([parentId])
+}
+
+// ---------------------------------------------------------------------------
+// Tags
+// ---------------------------------------------------------------------------
+
+model Tag {
+  id           String        @id @default(cuid())
+  name         String        @unique
+  transactions Transaction[] @relation("TransactionTags")
+}
+
+// ---------------------------------------------------------------------------
+// Transactions
+// ---------------------------------------------------------------------------
+
+enum TransactionType {
+  EXPENSE
+  INCOME
+  TRANSFER
+  REFUND
+  FEE
+  INTEREST
+  CASH_WITHDRAWAL
+}
+
+enum ReconciliationStatus {
+  UNRECONCILED
+  RECONCILED
+  IGNORED
+}
+
+model Transaction {
+  id     String @id @default(cuid())
+  account   Account @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  accountId String
+
+  date      DateTime // booking/transaction date
+  valueDate DateTime? // value date, if provided by the bank
+
+  merchant             String? // normalized merchant name, editable
+  normalizedDescription String? // cleaned description used for display/search
+  originalDescription  String  // raw, as imported (or entered) — never overwritten
+
+  // Canonical amount, in the transaction's own currency, minor units.
+  // Sign convention: negative = money out, positive = money in.
+  amount   Int
+  currency String
+
+  // Immutable snapshot of what was actually in the source file/row.
+  originalAmount   Int
+  originalCurrency String
+
+  // Cached conversion into the app's base currency at time of import /
+  // last recompute. Source of truth for conversion is the ExchangeRate
+  // table + convertAmount(); these are a convenience cache that gets
+  // refreshed by recomputeConversions() whenever the base currency or
+  // rates change.
+  baseAmount   Int?
+  baseCurrency String?
+  exchangeRate Float? // originalCurrency -> baseCurrency, at `date`
+
+  transactionType TransactionType @default(EXPENSE)
+
+  category   Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  categoryId String?
+
+  notes String?
+  tags  Tag[] @relation("TransactionTags")
+
+  sourceFile    String? // original filename, if imported
+  importDate    DateTime?
+  importBatch   ImportBatch? @relation(fields: [importBatchId], references: [id], onDelete: SetNull)
+  importBatchId String?
+
+  externalId String? // transaction/reference ID from the bank, if present
+
+  // Internal-transfer linkage: both legs of a transfer share a transferId.
+  transferId String?
+  transferMatch   TransferMatch? @relation("TransferLeg1")
+  transferMatchAsLeg2 TransferMatch? @relation("TransferLeg2")
+
+  // Recurring-payment linkage.
+  recurringSeries   RecurringSeries? @relation(fields: [recurringSeriesId], references: [id], onDelete: SetNull)
+  recurringSeriesId String?
+
+  reconciliationStatus ReconciliationStatus @default(UNRECONCILED)
+
+  // Duplicate-detection fingerprint: hash(accountId, date, amount, currency, normalizedDescription).
+  dedupeHash String
+
+  isDemo Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([accountId, date])
+  @@index([dedupeHash])
+  @@index([categoryId])
+  @@index([transferId])
+  @@index([externalId])
+  @@index([recurringSeriesId])
+}
+
+// Explicit record of a matched internal transfer pair, so matching is
+// auditable and reversible (rather than inferring it purely from a shared
+// transferId string).
+model TransferMatch {
+  id     String @id @default(cuid())
+  transferId String @unique
+
+  legOutId String @unique
+  legOut   Transaction @relation("TransferLeg1", fields: [legOutId], references: [id], onDelete: Cascade)
+
+  legInId String @unique
+  legIn   Transaction @relation("TransferLeg2", fields: [legInId], references: [id], onDelete: Cascade)
+
+  matchType String // AUTOMATIC | MANUAL
+  confidence Float?
+  createdAt DateTime @default(now())
+}
+
+// ---------------------------------------------------------------------------
+// Import profiles & batches
+// ---------------------------------------------------------------------------
+
+model ImportProfile {
+  id          String   @id @default(cuid())
+  name        String
+  institution String
+  // Signature used to auto-recognize a file on future uploads (e.g. a
+  // sorted/joined list of header names).
+  headerSignature String
+  // JSON-encoded ColumnMapping (see src/lib/import/types.ts)
+  columnMapping String
+  dateFormat     String? // e.g. "dd/MM/yyyy"
+  decimalFormat  String  @default("EU") // EU | US
+  account   Account? @relation(fields: [accountId], references: [id], onDelete: SetNull)
+  accountId String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  batches ImportBatch[]
+
+  @@index([institution])
+}
+
+enum ImportBatchStatus {
+  PENDING
+  COMPLETED
+  FAILED
+}
+
+model ImportBatch {
+  id        String   @id @default(cuid())
+  filename  String
+  account   Account  @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  accountId String
+
+  importProfile   ImportProfile? @relation(fields: [importProfileId], references: [id], onDelete: SetNull)
+  importProfileId String?
+
+  status ImportBatchStatus @default(PENDING)
+
+  rowCount        Int @default(0)
+  importedCount   Int @default(0)
+  duplicateCount  Int @default(0)
+  errorCount      Int @default(0)
+
+  // JSON-encoded array of { row, reason } for rows that could not be parsed.
+  errors String?
+
+  importedAt DateTime @default(now())
+
+  transactions Transaction[]
+
+  @@index([accountId])
+}
+
+// ---------------------------------------------------------------------------
+// Categorization rules
+// ---------------------------------------------------------------------------
+
+enum RuleField {
+  DESCRIPTION
+  MERCHANT
+  AMOUNT
+  ACCOUNT
+}
+
+enum RuleOperator {
+  CONTAINS
+  EQUALS
+  STARTS_WITH
+  ENDS_WITH
+  REGEX
+  AMOUNT_GT
+  AMOUNT_LT
+  AMOUNT_BETWEEN
+}
+
+model Rule {
+  id       String       @id @default(cuid())
+  field    RuleField
+  operator RuleOperator
+  value    String // for AMOUNT_BETWEEN: "min,max"
+
+  categoryId String?
+  category   Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+
+  merchantOverride String? // optionally also normalize merchant name
+
+  priority Int     @default(0)
+  active   Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([active, priority])
+}
+
+// ---------------------------------------------------------------------------
+// Budgets
+// ---------------------------------------------------------------------------
+
+enum BudgetPeriod {
+  WEEKLY
+  MONTHLY
+  ANNUAL
+  CUSTOM
+}
+
+model Budget {
+  id         String   @id @default(cuid())
+  category   Category? @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  categoryId String?
+  name       String? // used when categoryId is null (overall budget)
+
+  amount   Int // minor units
+  currency String
+
+  period    BudgetPeriod @default(MONTHLY)
+  startDate DateTime
+  endDate   DateTime?
+
+  isDemo Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([categoryId])
+}
+
+// ---------------------------------------------------------------------------
+// Exchange rates
+// ---------------------------------------------------------------------------
+
+enum RateSource {
+  SEED
+  MANUAL
+  API
+}
+
+model ExchangeRate {
+  id           String     @id @default(cuid())
+  date         DateTime
+  fromCurrency String
+  toCurrency   String
+  rate         Float
+  source       RateSource @default(MANUAL)
+  createdAt    DateTime   @default(now())
+
+  @@unique([date, fromCurrency, toCurrency])
+  @@index([fromCurrency, toCurrency, date])
+}
+
+// ---------------------------------------------------------------------------
+// Recurring transactions
+// ---------------------------------------------------------------------------
+
+enum RecurringFrequency {
+  WEEKLY
+  BIWEEKLY
+  MONTHLY
+  QUARTERLY
+  ANNUAL
+  IRREGULAR
+}
+
+model RecurringSeries {
+  id         String @id @default(cuid())
+  merchant   String
+  account    Account? @relation(fields: [accountId], references: [id], onDelete: SetNull)
+  accountId  String?
+  category   Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  categoryId String?
+
+  approxAmount Int // minor units, typical/last amount
+  currency     String
+  frequency    RecurringFrequency @default(MONTHLY)
+
+  nextExpectedDate DateTime?
+  isManual         Boolean @default(false) // user-flagged vs auto-detected
+  active           Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  transactions Transaction[]
+
+  @@index([merchant])
+}
+
+// ---------------------------------------------------------------------------
+// Reconciliation
+// ---------------------------------------------------------------------------
+
+model Reconciliation {
+  id        String   @id @default(cuid())
+  account   Account  @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  accountId String
+
+  asOfDate     DateTime
+  bankBalance  Int // minor units, as reported by the bank statement
+  appBalance   Int // minor units, calculated by the app at asOfDate
+  difference   Int // bankBalance - appBalance
+  status       String // RECONCILED | DIFFERENCE
+  notes        String?
+
+  createdAt DateTime @default(now())
+
+  @@index([accountId, asOfDate])
+}
+
+// ---------------------------------------------------------------------------
+// Net worth snapshots (for historical charting)
+// ---------------------------------------------------------------------------
+
+model NetWorthSnapshot {
+  id       String   @id @default(cuid())
+  date     DateTime @unique
+  assets      Int // minor units, base currency
+  liabilities Int // minor units, base currency
+  netWorth    Int // minor units, base currency
+  baseCurrency String
+  createdAt DateTime @default(now())
+}
+
+// ---------------------------------------------------------------------------
+// App settings (singleton)
+// ---------------------------------------------------------------------------
+
+model Settings {
+  id              Int     @id @default(1)
+  baseCurrency    String  @default("EUR")
+  demoDataLoaded  Boolean @default(false)
+  transferDateWindowDays Int @default(3)
+  updatedAt       DateTime @updatedAt
+}
