@@ -137,6 +137,14 @@ export async function commitImport(input: CommitImportInput): Promise<CommitImpo
   const { candidates, errors } = buildCandidateTransactions(input.parsed, input.mapping, account.currency);
   const rules = await loadActiveRules();
 
+  // If the source file already assigns a category per row (e.g. an export
+  // from another budgeting tool), honor it directly rather than re-guessing
+  // via rules — but only when it matches one of this app's existing
+  // category names, so an arbitrary import file can't silently spawn junk
+  // categories outside of Settings.
+  const allCategories = await db.category.findMany({ select: { id: true, name: true } });
+  const categoryByName = new Map(allCategories.map((c) => [c.name.trim().toLowerCase(), c.id]));
+
   const skip = new Set(input.skipRows);
   const toImport = candidates.filter((c) => !skip.has(c.row));
 
@@ -181,6 +189,8 @@ export async function commitImport(input: CommitImportInput): Promise<CommitImpo
     const base = await convertMinorAmount(amount, currency, settings.baseCurrency, c.date);
     const transactionType = amount >= 0 ? TransactionType.INCOME : TransactionType.EXPENSE;
 
+    const categoryFromFile = c.categoryName ? categoryByName.get(c.categoryName.trim().toLowerCase()) : undefined;
+
     await db.transaction.create({
       data: {
         accountId: input.accountId,
@@ -197,7 +207,7 @@ export async function commitImport(input: CommitImportInput): Promise<CommitImpo
         baseCurrency: settings.baseCurrency,
         exchangeRate: base.rate,
         transactionType,
-        categoryId: ruleMatch.categoryId,
+        categoryId: categoryFromFile ?? ruleMatch.categoryId,
         sourceFile: input.filename,
         importDate: new Date(),
         importBatchId: batch.id,

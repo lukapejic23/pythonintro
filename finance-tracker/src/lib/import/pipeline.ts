@@ -28,6 +28,7 @@ export function buildCandidateTransactions(
   const currencyCol = colOf(mapping, "currency");
   const balanceCol = colOf(mapping, "balance");
   const refCol = colOf(mapping, "referenceId");
+  const categoryCol = colOf(mapping, "category");
 
   const candidates: CandidateTransaction[] = [];
   const errors: RowError[] = [];
@@ -83,7 +84,7 @@ export function buildCandidateTransactions(
     const merchantRaw = merchantCol !== null ? row[merchantCol] ?? "" : "";
     const originalDescription = [descRaw, merchantCol !== null && merchantCol !== descCol ? merchantRaw : ""]
       .filter(Boolean)
-      .join(" — ") || row.filter((c, i) => ![dateCol, valueDateCol, amountCol, debitCol, creditCol, balanceCol].includes(i)).join(" ").trim();
+      .join(" — ") || row.filter((c, i) => ![dateCol, valueDateCol, amountCol, debitCol, creditCol, balanceCol, categoryCol].includes(i)).join(" ").trim();
 
     if (!originalDescription) {
       errors.push({ row: rowNum, reason: "Missing description", raw: row });
@@ -112,6 +113,7 @@ export function buildCandidateTransactions(
       currency,
       externalId: refCol !== null && row[refCol]?.trim() ? row[refCol].trim() : null,
       balanceHint: balanceHint !== null ? toMinorUnits(balanceHint, currency) : null,
+      categoryName: categoryCol !== null && row[categoryCol]?.trim() ? row[categoryCol].trim() : null,
     });
   });
 

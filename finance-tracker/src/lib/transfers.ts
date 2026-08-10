@@ -105,16 +105,27 @@ export async function confirmTransferMatch(
   confidence?: number,
 ): Promise<void> {
   const transferId = randomUUID();
-  const categoryId = await transferCategoryId();
+  const defaultCategoryId = await transferCategoryId();
+
+  // Don't clobber a category the row already has (e.g. imported directly
+  // from a source file, or a user-defined category like "Savings") if it's
+  // already a TRANSFER-kind category — only fall back to the generic
+  // "Account transfer" default when the leg has no transfer-appropriate
+  // category of its own.
+  const [legOut, legIn] = await Promise.all([
+    db.transaction.findUniqueOrThrow({ where: { id: legOutId }, include: { category: true } }),
+    db.transaction.findUniqueOrThrow({ where: { id: legInId }, include: { category: true } }),
+  ]);
+  const categoryFor = (leg: typeof legOut) => (leg.category?.kind === "TRANSFER" ? leg.categoryId : defaultCategoryId);
 
   await db.$transaction([
     db.transaction.update({
       where: { id: legOutId },
-      data: { transferId, transactionType: TransactionType.TRANSFER, categoryId },
+      data: { transferId, transactionType: TransactionType.TRANSFER, categoryId: categoryFor(legOut) },
     }),
     db.transaction.update({
       where: { id: legInId },
-      data: { transferId, transactionType: TransactionType.TRANSFER, categoryId },
+      data: { transferId, transactionType: TransactionType.TRANSFER, categoryId: categoryFor(legIn) },
     }),
     db.transferMatch.create({
       data: { transferId, legOutId, legInId, matchType, confidence: confidence ?? null },

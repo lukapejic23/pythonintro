@@ -19,6 +19,7 @@ const KEYWORDS: Record<Exclude<ColumnRole, "ignore">, string[]> = {
   currency: ["currency", "valuta", "ccy", "devise", "währung", "iso currency"],
   balance: ["balance", "saldo", "running balance", "solde", "kontostand", "closing balance"],
   referenceId: ["reference", "transaction id", "ref", "riferimento", "référence", "id", "transazione"],
+  category: ["category", "categoria", "catégorie", "kategorie", "tag", "type of expense"],
 };
 
 function scoreHeader(header: string, role: Exclude<ColumnRole, "ignore">): number {
@@ -70,7 +71,7 @@ export function detectColumns(headers: string[], sampleRows: string[][]): Column
 
   const roles: Exclude<ColumnRole, "ignore">[] = [
     "date", "valueDate", "description", "merchant", "debit", "credit",
-    "amount", "currency", "balance", "referenceId",
+    "amount", "currency", "balance", "referenceId", "category",
   ];
 
   // Score every (column, role) pair from header text; content shape acts

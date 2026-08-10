@@ -103,10 +103,15 @@ export function TransactionDrawer({
           </p>
         </div>
 
-        {transaction.transactionType === "TRANSFER" && (
+        {transaction.transactionType === "TRANSFER" && transaction.transferId && (
           <div className="flex items-center justify-between rounded-lg border border-[var(--border-strong)] px-3 py-2 text-sm">
             <span className="flex items-center gap-1.5 text-[var(--text-secondary)]"><TagIcon size={13} /> Matched internal transfer</span>
             <Button variant="ghost" size="sm" onClick={unmatch} disabled={pending}>Unmatch</Button>
+          </div>
+        )}
+        {transaction.transactionType === "TRANSFER" && !transaction.transferId && (
+          <div className="rounded-lg border border-[var(--border-strong)] px-3 py-2 text-sm text-[var(--text-secondary)]">
+            <span className="flex items-center gap-1.5"><TagIcon size={13} /> Excluded from spending as a transfer, but no matching counterpart transaction was found (amount or timing didn&apos;t line up).</span>
           </div>
         )}
 

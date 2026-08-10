@@ -1,0 +1,6690 @@
+[
+{
+"date": "2026-02-01",
+"description": "Barberini Film",
+"amount": -11.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-01",
+"description": "Nicola back JustEat",
+"amount": 6.5,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-02-01",
+"description": "JustEat",
+"amount": -13.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-02",
+"description": "Velo",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-02",
+"description": "Cacio e pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-02",
+"description": "Tigre",
+"amount": -21.95,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-02",
+"description": "Capelli",
+"amount": -15.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-02",
+"description": "Rent Febbrario",
+"amount": -550.0,
+"category": "Rent",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-02",
+"description": "Savings",
+"amount": -300.0,
+"category": "Savings",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-02-02",
+"description": "Savings",
+"amount": 300.0,
+"category": "Savings",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-02-03",
+"description": "Jana",
+"amount": -4.29,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-03",
+"description": "Bar caffe",
+"amount": -3.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-03",
+"description": "Vejp",
+"amount": -9.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-03",
+"description": "Fiammifero",
+"amount": -1.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-03",
+"description": "Tigre",
+"amount": -13.43,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-03",
+"description": "Risparmio Casa",
+"amount": -16.33,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-03",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-04",
+"description": "Velo",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-04",
+"description": "Tigre",
+"amount": -9.51,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-05",
+"description": "Cinese",
+"amount": -12.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-05",
+"description": "Risparmio Casa",
+"amount": -3.3,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-05",
+"description": "Tigre",
+"amount": -13.94,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-06",
+"description": "Velo",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-06",
+"description": "Moccia Bar",
+"amount": -2.1,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-06",
+"description": "Cacio e Pepe",
+"amount": -3.67,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-06",
+"description": "Tigre",
+"amount": -13.34,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-06",
+"description": "Mizzica",
+"amount": -7.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-07",
+"description": "DM Ognjen",
+"amount": -4.33,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-08",
+"description": "Delia Rossa",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-08",
+"description": "Esselunga",
+"amount": -5.99,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-08",
+"description": "Todis",
+"amount": -25.28,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-09",
+"description": "Velo",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-09",
+"description": "Transfer",
+"amount": -160.0,
+"category": "Savings",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-09",
+"description": "Transfer",
+"amount": 160.0,
+"category": "Savings",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-02-09",
+"description": "Taparelle",
+"amount": -160.0,
+"category": "Utilities",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-09",
+"description": "Share the Meal",
+"amount": -2.1,
+"category": "Health",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-10",
+"description": "Cinese",
+"amount": -12.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-10",
+"description": "Viminale",
+"amount": -2.3,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-10",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-10",
+"description": "Iliad",
+"amount": -9.99,
+"category": "Phone",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-10",
+"description": "Amazon Prime",
+"amount": -2.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-10",
+"description": "Spotify",
+"amount": -6.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-11",
+"description": "Mina Spritz",
+"amount": -28.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-11",
+"description": "Mina back",
+"amount": 25.0,
+"category": "Going out",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-02-11",
+"description": "Tabacchi",
+"amount": -7.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-11",
+"description": "Cacio e pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-11",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-12",
+"description": "Tabacchi",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-12",
+"description": "IKEA Chairs",
+"amount": -60.9,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-13",
+"description": "Cacio e pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-13",
+"description": "Bird",
+"amount": -4.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-14",
+"description": "Hotpot Shudaxia",
+"amount": -71.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-14",
+"description": "Velo",
+"amount": -6.8,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-14",
+"description": "Todis",
+"amount": -8.45,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-15",
+"description": "Nicola Hotpot back",
+"amount": 35.0,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-02-15",
+"description": "Esselunga",
+"amount": -3.48,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-15",
+"description": "Casa and Co",
+"amount": -4.58,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-16",
+"description": "Mercato Centrale",
+"amount": -17.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-16",
+"description": "Bar Viminale",
+"amount": -1.3,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-16",
+"description": "Tabacchi Roma",
+"amount": -7.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-16",
+"description": "Carrefour",
+"amount": -1.75,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-17",
+"description": "Cacio e pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-17",
+"description": "Luca Baccari Tabacchi",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-18",
+"description": "Esselunga",
+"amount": -2.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-19",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-19",
+"description": "Cacio e pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-19",
+"description": "Gympass",
+"amount": -59.99,
+"category": "Gym",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-19",
+"description": "SATUR PASSIONE CASA",
+"amount": -29.99,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-19",
+"description": "DG Produzioni",
+"amount": -9.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-19",
+"description": "McDonald's",
+"amount": -3.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-20",
+"description": "Delia",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-20",
+"description": "iliad",
+"amount": -21.99,
+"category": "Internet",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-20",
+"description": "Mattarello Parioli",
+"amount": -62.7,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-21",
+"description": "Supplizio",
+"amount": -12.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-02-21",
+"description": "Signorvino",
+"amount": -6.3,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-22",
+"description": "Jovan Cash Back",
+"amount": 102.4,
+"category": "Going out",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-02-22",
+"description": "Mr. Pling Dumplings",
+"amount": -8.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-02-22",
+"description": "Delia Rossa",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-22",
+"description": "Supermercato Xin Shi",
+"amount": -1.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-23",
+"description": "Tabacchi",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-23",
+"description": "Cacio e Pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-23",
+"description": "Taglio",
+"amount": -12.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-24",
+"description": "JustEat",
+"amount": -15.3,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-24",
+"description": "Transfer",
+"amount": -50.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-02-24",
+"description": "Transfer",
+"amount": 50.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-02-24",
+"description": "Cacio e Pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-25",
+"description": "Tabacchi",
+"amount": -11.0,
+"category": "Other",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-25",
+"description": "Dott",
+"amount": -2.85,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-25",
+"description": "Sara Internet Januar",
+"amount": 12.0,
+"category": "Internet",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-02-26",
+"description": "Tata Poklon",
+"amount": -75.0,
+"category": "Other",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-26",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-02-26",
+"description": "Transfer",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-02-26",
+"description": "Menjacnica",
+"amount": 0.05,
+"category": "Other",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-02-26",
+"description": "Zyn Jana",
+"amount": -20.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-02-26",
+"description": "Mikromarket",
+"amount": -0.78,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-27",
+"description": "Menjacnica",
+"amount": 7.57,
+"category": "Other",
+"type": "Income",
+"account": "Erste"
+},
+{
+"date": "2026-02-27",
+"description": "Cacio e Pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-27",
+"description": "Tigre",
+"amount": -29.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-27",
+"description": "Stipendio Febbraio",
+"amount": 1550.24,
+"category": "Salary",
+"type": "Income",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-02-27",
+"description": "Transfer",
+"amount": -500.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-02-27",
+"description": "Transfer",
+"amount": 500.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-02-28",
+"description": "Nicola Back McDonalds",
+"amount": 10.0,
+"category": "Going out",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-02-28",
+"description": "Bird",
+"amount": -3.44,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-28",
+"description": "Trenitalia",
+"amount": -3.6,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-28",
+"description": "Urbinati Caffe",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-28",
+"description": "Foto",
+"amount": -3.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-02-28",
+"description": "McDonald\u2019s",
+"amount": -24.4,
+"category": "Going out",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-28",
+"description": "Tigre",
+"amount": -2.89,
+"category": "Groceries",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-02-28",
+"description": "Tigre",
+"amount": -5.98,
+"category": "Groceries",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-03-01",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-01",
+"description": "Zaro Marko",
+"amount": -6.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-01",
+"description": "Tigre",
+"amount": -2.97,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-01",
+"description": "Rent Marzo",
+"amount": -550.0,
+"category": "Rent",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-03",
+"description": "Cacio e Pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-03",
+"description": "Tigre",
+"amount": -23.46,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-03",
+"description": "Tabacchi",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-04",
+"description": "Tigre",
+"amount": -12.44,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-05",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-05",
+"description": "Pekara",
+"amount": -1.63,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-05",
+"description": "Cacio e Pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-05",
+"description": "Tigre",
+"amount": -4.19,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-06",
+"description": "Tabacchi",
+"amount": -7.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-06",
+"description": "Mercato Centrale",
+"amount": -4.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-06",
+"description": "Carrefour",
+"amount": -3.14,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-06",
+"description": "Tigre",
+"amount": -13.19,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-07",
+"description": "Flowers",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-03-07",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-07",
+"description": "Tabacchi",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-07",
+"description": "Tabacchi",
+"amount": -5.5,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-07",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-08",
+"description": "Esselunga",
+"amount": -1.72,
+"category": "Groceries",
+"type": "Expense",
+"account": "Erste"
+},
+{
+"date": "2026-03-08",
+"description": "Tabacchi",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-09",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-09",
+"description": "Siren Coffee",
+"amount": -6.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-09",
+"description": "Bar della pace",
+"amount": -13.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-10",
+"description": "Piante",
+"amount": -10.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-03-10",
+"description": "Dott",
+"amount": -2.85,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-10",
+"description": "iliad",
+"amount": -9.99,
+"category": "Phone",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-10",
+"description": "Casa & Co.",
+"amount": -10.32,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-10",
+"description": "Spotify",
+"amount": -6.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-10",
+"description": "Madrid ticket return",
+"amount": -55.94,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-10",
+"description": "Amazon Prime",
+"amount": -2.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-11",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-11",
+"description": "Cacio e pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-12",
+"description": "Cacio e pepe",
+"amount": -1.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-12",
+"description": "Bar Viminale",
+"amount": -4.05,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-12",
+"description": "Supermercato Tigre",
+"amount": -10.77,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-13",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-13",
+"description": "Carrefour",
+"amount": -1.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-13",
+"description": "Rist. Cinese Internaz.",
+"amount": -12.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-13",
+"description": "Smeg Distribuzione S...",
+"amount": -49.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-13",
+"description": "Starbucks",
+"amount": -12.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-14",
+"description": "Transfer to DAVIDE CELLINI",
+"amount": -45.0,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-14",
+"description": "Caffe Ltd",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-14",
+"description": "Natura Roma Tritone",
+"amount": -4.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-14",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Italo",
+"amount": -85.41,
+"category": "Travel",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-15",
+"description": "Transfer",
+"amount": -145.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-15",
+"description": "Bird",
+"amount": -4.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Madrid ticket",
+"amount": -109.97,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Transfer",
+"amount": 145.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Serbia return ticker",
+"amount": -145.0,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Scattering food",
+"amount": -18.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Tiger Italia",
+"amount": -0.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Just Eat",
+"amount": -7.8,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-15",
+"description": "Amazon",
+"amount": -4.12,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-16",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-16",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-16",
+"description": "Rist. Cinese Internaz.",
+"amount": -12.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-16",
+"description": "Transfer",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-03-17",
+"description": "Esselunga",
+"amount": -5.99,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-17",
+"description": "Cacio e pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-17",
+"description": "Donazione",
+"amount": -2.1,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-18",
+"description": "Tigre",
+"amount": -2.78,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-18",
+"description": "Tigre",
+"amount": -0.89,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-18",
+"description": "Tigre",
+"amount": -3.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-18",
+"description": "Velo",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-19",
+"description": "Jana flasica back",
+"amount": 20.0,
+"category": "Other",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-03-19",
+"description": "Cvece",
+"amount": -25.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-03-19",
+"description": "Marko cvece",
+"amount": 25.0,
+"category": "Other",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-03-19",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-19",
+"description": "Gympass",
+"amount": -59.99,
+"category": "Gym",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-19",
+"description": "Delia",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-19",
+"description": "Sara Internet Mart I struja",
+"amount": 37.0,
+"category": "Utilities",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-03-19",
+"description": "Donazione",
+"amount": -2.1,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-20",
+"description": "Velo",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-20",
+"description": "Iliad Internet",
+"amount": -21.99,
+"category": "Internet",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-20",
+"description": "Cacio e pepe",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-21",
+"description": "Koncert",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-03-21",
+"description": "Tigre",
+"amount": -0.69,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-21",
+"description": "Tigre",
+"amount": -6.24,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-21",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-21",
+"description": "Levia",
+"amount": -5.5,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-22",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-22",
+"description": "Bird",
+"amount": -10.44,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-22",
+"description": "Transfer",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-03-22",
+"description": "Velo",
+"amount": -6.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-22",
+"description": "Dott",
+"amount": -3.22,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-23",
+"description": "Carrefour",
+"amount": -1.19,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-23",
+"description": "Taliani",
+"amount": -16.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-23",
+"description": "Bar Viminale",
+"amount": -4.15,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-23",
+"description": "Cacio e Pepe",
+"amount": -2.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-23",
+"description": "Certificato di Residenza",
+"amount": -16.28,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-23",
+"description": "Todis",
+"amount": -12.99,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-24",
+"description": "Bar Moccia",
+"amount": -2.1,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-24",
+"description": "Cacio e Pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-24",
+"description": "Tabacchi Roma",
+"amount": -7.5,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-24",
+"description": "Esselunga",
+"amount": -4.86,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-24",
+"description": "Deda",
+"amount": 50.0,
+"category": "Salary",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-03-25",
+"description": "Mr Vape Velo",
+"amount": -7.9,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-25",
+"description": "Roma Metro",
+"amount": -1.5,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-25",
+"description": "Cacio e Pepe",
+"amount": -1.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-25",
+"description": "Premio di Laurea",
+"amount": 3827.5,
+"category": "Salary",
+"type": "Income",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-25",
+"description": "Chopsticks Parioli",
+"amount": -99.2,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-03-26",
+"description": "Taxi",
+"amount": -60.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-26",
+"description": "50 Kal\u00f3",
+"amount": -60.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-03-27",
+"description": "Stipendio Marzo",
+"amount": 1571.28,
+"category": "Salary",
+"type": "Income",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-28",
+"description": "Konforme",
+"amount": -21.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-29",
+"description": "Terea Yellow",
+"amount": -5.5,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-29",
+"description": "Delia Rossa",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-03-29",
+"description": "Transfer",
+"amount": -650.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-03-29",
+"description": "Transfer",
+"amount": 650.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-03-30",
+"description": "Gympass",
+"amount": -41.28,
+"category": "Gym",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-30",
+"description": "Jana Hrana",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-30",
+"description": "Esselunga",
+"amount": -1.77,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-30",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-31",
+"description": "Magazzini Gabrielli SP A.",
+"amount": -3.53,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-31",
+"description": "Vip mobile d.o.o.",
+"amount": -4.29,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-03-31",
+"description": "Negresco",
+"amount": -9.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-01",
+"description": "Sano Lab",
+"amount": -1.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-01",
+"description": "Just Eat",
+"amount": -15.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-02",
+"description": "Mr Vape",
+"amount": -7.9,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-02",
+"description": "Moccia",
+"amount": -2.1,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-02",
+"description": "Tabacchi Vannozzi",
+"amount": -27.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-02",
+"description": "Todis",
+"amount": -7.06,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-03",
+"description": "McDonald's",
+"amount": -9.6,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-03",
+"description": "To Enel Energia S.p.A.",
+"amount": -53.22,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Bird",
+"amount": -2.52,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Bird",
+"amount": -2.72,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Gruppo Torinese Trasporti",
+"amount": -3.7,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Lavazza Eventi Srl Museo",
+"amount": -22.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Gruppo Torinese Trasporti",
+"amount": -5.7,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Lavazza Eventi Shop",
+"amount": -6.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Tabaccheria",
+"amount": -10.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Parfem",
+"amount": -100.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-04-04",
+"description": "Slicica",
+"amount": -13.0,
+"category": "Clothes",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-04",
+"description": "Nodo",
+"amount": -14.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "iN's mercato",
+"amount": -3.97,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Tiger Italia",
+"amount": -3.0,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Wip Work In Progress Srl",
+"amount": -12.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-04",
+"description": "Wide",
+"amount": -25.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-05",
+"description": "Terea",
+"amount": -5.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-05",
+"description": "Olja back",
+"amount": 12.0,
+"category": "Going out",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-04-05",
+"description": "Sveca",
+"amount": -1.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-06",
+"description": "Gruppo Torinese Trasporti",
+"amount": -3.7,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-06",
+"description": "McDonald's",
+"amount": -26.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-06",
+"description": "Caffe' Duca",
+"amount": -2.9,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-06",
+"description": "Rent Aprile",
+"amount": -550.0,
+"category": "Rent",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-04-07",
+"description": "Dott Verification",
+"amount": -0.02,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-07",
+"description": "Home stuff, basket, freshener",
+"amount": -30.65,
+"category": "Other",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-07",
+"description": "Cash reconciliation",
+"amount": 7.0,
+"category": "Other",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-04-08",
+"description": "Transfer",
+"amount": -200.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-04-08",
+"description": "Transfer",
+"amount": 200.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-04-08",
+"description": "Tigre",
+"amount": -9.95,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-08",
+"description": "Satispay",
+"amount": -11.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-08",
+"description": "Pranzo Lasagna",
+"amount": -3.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-08",
+"description": "Haircut",
+"amount": -12.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-08",
+"description": "Temu",
+"amount": -1.73,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-09",
+"description": "Bus Aeroporto",
+"amount": -7.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-09",
+"description": "Tabacchi",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-09",
+"description": "Bar Nomos",
+"amount": -15.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-09",
+"description": "Bar della pace",
+"amount": -13.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "McDonald\u2019s",
+"amount": -3.01,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-10",
+"description": "Prado Coffee",
+"amount": -11.0,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-10",
+"description": "Souvenirs",
+"amount": -8.6,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-10",
+"description": "Popeyes",
+"amount": -13.28,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-10",
+"description": "Vino",
+"amount": -6.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-10",
+"description": "Acqua aeroporto",
+"amount": -2.4,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Metro Madrid",
+"amount": -12.8,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Dunkin",
+"amount": -8.15,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Iliad",
+"amount": -9.99,
+"category": "Phone",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Tabacchi",
+"amount": -6.5,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Taco Bell",
+"amount": -7.73,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Appartamento Madrid",
+"amount": -120.36,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Spotify",
+"amount": -11.99,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-10",
+"description": "Amazon Prime",
+"amount": -2.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-11",
+"description": "Starbucks",
+"amount": -4.41,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-11",
+"description": "Olive Garden",
+"amount": -62.9,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-11",
+"description": "Catedral",
+"amount": -2.0,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-11",
+"description": "Incenso",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-11",
+"description": "Beer Store",
+"amount": -5.71,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-11",
+"description": "Papa Johns",
+"amount": -5.0,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-11",
+"description": "Cocktail",
+"amount": -15.2,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-11",
+"description": "Nicola back",
+"amount": 3.0,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-11",
+"description": "Nicola back",
+"amount": 20.0,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-12",
+"description": "Tacobell",
+"amount": -15.52,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Withdrawal",
+"amount": -200.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Oways Coffee THE BEST",
+"amount": -7.8,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "TKO Tacos",
+"amount": -18.75,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Starbucks Mug",
+"amount": -18.5,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Primark",
+"amount": -7.5,
+"category": "Other",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Dia Mercado",
+"amount": -4.38,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Tabacchi",
+"amount": -7.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Metro Madrid",
+"amount": -4.9,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Burger King",
+"amount": -16.41,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-12",
+"description": "Nicola back",
+"amount": 12.75,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-12",
+"description": "Locker",
+"amount": -11.9,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-12",
+"description": "Nicola back locker",
+"amount": 5.95,
+"category": "Other",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-12",
+"description": "Tacos",
+"amount": -4.63,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-12",
+"description": "Nicola back",
+"amount": 5.5,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-12",
+"description": "Withdrawal",
+"amount": -2.95,
+"category": "NT Fee",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-04-13",
+"description": "Cotral",
+"amount": -5.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-13",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-13",
+"description": "Transfer",
+"amount": 174.93,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-13",
+"description": "ENI Gas Novembre-Febbraio",
+"amount": -174.93,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-13",
+"description": "Transfer for Gas",
+"amount": -174.93,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-04-13",
+"description": "Cash Withdrawal",
+"amount": 200.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-04-14",
+"description": "Filettaro",
+"amount": -18.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-14",
+"description": "McDonald\u2019s",
+"amount": -1.69,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-14",
+"description": "Baccari Luca",
+"amount": -11.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-14",
+"description": "Bird",
+"amount": -4.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-15",
+"description": "Tigre",
+"amount": -16.75,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-16",
+"description": "Negresco",
+"amount": -9.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-16",
+"description": "Snus Jana",
+"amount": -20.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-16",
+"description": "Delia",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-16",
+"description": "Transfer Satispay",
+"amount": -50.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-16",
+"description": "Transfer Satispay",
+"amount": 50.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-04-16",
+"description": "Esselunga",
+"amount": -18.88,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-04-16",
+"description": "Fee Satispay",
+"amount": -1.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-17",
+"description": "Bar Viminale",
+"amount": -1.4,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-17",
+"description": "Cacio e Pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-17",
+"description": "Transfer",
+"amount": -200.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-04-17",
+"description": "Transfer",
+"amount": 200.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-17",
+"description": "Cacio e Pepe",
+"amount": -8.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Edenred"
+},
+{
+"date": "2026-04-17",
+"description": "Sara Internet April I Gas",
+"amount": 100.0,
+"category": "Utilities",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-04-18",
+"description": "Milja back",
+"amount": 25.5,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-18",
+"description": "Milja back",
+"amount": 26.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-04-18",
+"description": "Milja poklon",
+"amount": -76.6,
+"category": "Gifts",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-18",
+"description": "Jana",
+"amount": -3.47,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-18",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-18",
+"description": "Fragole",
+"amount": -2.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-18",
+"description": "Verdure",
+"amount": -23.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-18",
+"description": "Spinaci",
+"amount": -7.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-18",
+"description": "Cetrioli",
+"amount": -3.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-18",
+"description": "Delia",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-18",
+"description": "Spesa Todis",
+"amount": -36.15,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-19",
+"description": "Detersivo",
+"amount": -10.2,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-19",
+"description": "Amazon order",
+"amount": -0.82,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-20",
+"description": "Internet Iliad",
+"amount": -21.99,
+"category": "Internet",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-20",
+"description": "Tabaccheria e stampa",
+"amount": -14.0,
+"category": "Administrative",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-20",
+"description": "Tigre",
+"amount": -2.39,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-20",
+"description": "Bibis ?",
+"amount": -6.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-21",
+"description": "Cacio e Pepe",
+"amount": -1.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-21",
+"description": "Cacio e Pepe",
+"amount": -8.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Edenred"
+},
+{
+"date": "2026-04-22",
+"description": "Jana",
+"amount": -2.15,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-23",
+"description": "Tabaccheria",
+"amount": -11.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-23",
+"description": "Print",
+"amount": -8.0,
+"category": "Administrative",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-23",
+"description": "Gelateria",
+"amount": -3.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-24",
+"description": "Cacio e Pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-24",
+"description": "Caffe' Duca",
+"amount": -2.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-24",
+"description": "Cacio e Pepe",
+"amount": -8.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Edenred"
+},
+{
+"date": "2026-04-24",
+"description": "Tigre",
+"amount": -29.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-25",
+"description": "Tabaccheria",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-25",
+"description": "Uniqlo",
+"amount": -112.7,
+"category": "Clothes",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-25",
+"description": "San Calisto",
+"amount": -8.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-25",
+"description": "Pizza",
+"amount": -10.3,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-26",
+"description": "Todis",
+"amount": -18.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-26",
+"description": "Delia",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-27",
+"description": "Salary April",
+"amount": 1595.67,
+"category": "Salary",
+"type": "Income",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-04-27",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-04-27",
+"description": "Transfer",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-04-27",
+"description": "Tabaccheria",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-27",
+"description": "Permesso di soggiorno",
+"amount": -112.46,
+"category": "Administrative",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-27",
+"description": "Ristorante Camponeschi",
+"amount": -17.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-28",
+"description": "Lidl",
+"amount": -123.43,
+"category": "Groceries",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-04-28",
+"description": "Pam Panorama",
+"amount": -5.4,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-28",
+"description": "Tabacchi Roma",
+"amount": -7.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-28",
+"description": "La Ripiena",
+"amount": -13.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-04-29",
+"description": "Cacio e pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-29",
+"description": "Cacio e Pepe",
+"amount": -8.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Edenred"
+},
+{
+"date": "2026-04-29",
+"description": "Tigre",
+"amount": -4.95,
+"category": "Groceries",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-04-30",
+"description": "Baccari Luca",
+"amount": -5.5,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-30",
+"description": "Gympass",
+"amount": -79.99,
+"category": "Gym",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-30",
+"description": "Baccari Luca",
+"amount": -9.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-04-30",
+"description": "Esselunga",
+"amount": -34.24,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-01",
+"description": "Paris flights",
+"amount": -187.0,
+"category": "Travel",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-05-01",
+"description": "Rent Maggio",
+"amount": -550.0,
+"category": "Rent",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-05-01",
+"description": "Ricarica Satispay",
+"amount": 160.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-05-01",
+"description": "Balance rewards",
+"amount": 46.44,
+"category": "NT Balance Rewards",
+"type": "Income",
+"account": "NT Account"
+},
+{
+"date": "2026-05-02",
+"description": "Transfer",
+"amount": -200.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-02",
+"description": "Camponeschi",
+"amount": -12.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-02",
+"description": "Zyn",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-02",
+"description": "Apple Pay deposit by *8778",
+"amount": 200.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-02",
+"description": "Mamo S.a.s.di Mazzeo Piet",
+"amount": -3.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-02",
+"description": "Bibliotechina Srls",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-02",
+"description": "Conad",
+"amount": -10.47,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-03",
+"description": "Bibliotechina Srls",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-03",
+"description": "Uber",
+"amount": -33.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-03",
+"description": "La Cannoleria",
+"amount": -6.2,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-03",
+"description": "Gelateria Marinari",
+"amount": -3.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-03",
+"description": "Transfer from NICOLA COSTANTINI",
+"amount": 16.5,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-03",
+"description": "Transfer",
+"amount": -72.94,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-03",
+"description": "Transfer",
+"amount": 72.94,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-03",
+"description": "Transfer",
+"amount": -150.33,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-03",
+"description": "Transfer",
+"amount": 150.33,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-04",
+"description": "Paris Apartment",
+"amount": -274.36,
+"category": "Travel",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-05-04",
+"description": "Zyn",
+"amount": -10.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-04",
+"description": "Conad",
+"amount": -6.58,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-04",
+"description": "Esselunga",
+"amount": -22.54,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-04",
+"description": "Transfer from ANA BULAJIC",
+"amount": 137.5,
+"category": "Travel",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-05",
+"description": "Transfer",
+"amount": -11.92,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-05",
+"description": "Transfer",
+"amount": 11.92,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-05-05",
+"description": "Amazon",
+"amount": -65.41,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-05",
+"description": "Cacio e pepe",
+"amount": -5.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-05",
+"description": "Cacio e Pepe",
+"amount": -8.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Edenred"
+},
+{
+"date": "2026-05-05",
+"description": "Fee NT",
+"amount": -79.0,
+"category": "NT Fee",
+"type": "Expense",
+"account": "NT Account"
+},
+{
+"date": "2026-05-05",
+"description": "Esselunga",
+"amount": -15.42,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-06",
+"description": "Exchanged to RSD",
+"amount": -1.15,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-06",
+"description": "Moccia",
+"amount": -2.7,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-06",
+"description": "Osteria Chiana",
+"amount": -51.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-07",
+"description": "MATREM Bakery (Piazza Bologna)",
+"amount": -6.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-08",
+"description": "Bar Viminale",
+"amount": -4.15,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-08",
+"description": "Ristorante Cinese",
+"amount": -12.8,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-09",
+"description": "Tabaccheria",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-09",
+"description": "Todis",
+"amount": -8.34,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-10",
+"description": "Slike",
+"amount": -1.64,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-10",
+"description": "Phone",
+"amount": -9.99,
+"category": "Phone",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-10",
+"description": "Tigre",
+"amount": -45.88,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-10",
+"description": "Jana",
+"amount": -2.52,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-10",
+"description": "Spotify",
+"amount": -11.99,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-10",
+"description": "Amazon",
+"amount": -2.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-11",
+"description": "Tabaccheria",
+"amount": -10.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-11",
+"description": "Gelato",
+"amount": -4.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-11",
+"description": "Conad",
+"amount": -6.75,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-11",
+"description": "Book",
+"amount": -14.82,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-11",
+"description": "Satispay",
+"amount": 47.22,
+"category": "Groceries",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-05-12",
+"description": "Metro Card",
+"amount": -250.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-12",
+"description": "Satispay",
+"amount": -47.22,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-12",
+"description": "Negresco",
+"amount": -13.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-12",
+"description": "Popeyes",
+"amount": -12.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-13",
+"description": "Kose",
+"amount": -18.79,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-13",
+"description": "Share the Meal",
+"amount": -2.1,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-14",
+"description": "Bird",
+"amount": -4.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-15",
+"description": "Tabaccheria",
+"amount": -11.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-15",
+"description": "McDonald\u2019s",
+"amount": -11.69,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-16",
+"description": "Capelli",
+"amount": -12.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-16",
+"description": "Piante",
+"amount": -3.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-16",
+"description": "Tigre",
+"amount": -28.02,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-17",
+"description": "Claude.ai",
+"amount": -21.96,
+"category": "Administrative",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-17",
+"description": "Transfer to NICOLA COSTANTINI",
+"amount": -7.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-17",
+"description": "Snus",
+"amount": -10.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-17",
+"description": "Todis",
+"amount": -9.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-18",
+"description": "Cinese",
+"amount": -12.8,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-20",
+"description": "Sfizi di Pizza",
+"amount": -9.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-20",
+"description": "iliad",
+"amount": -21.99,
+"category": "Internet",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-20",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-22",
+"description": "Cinese",
+"amount": -9.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-22",
+"description": "Moccia",
+"amount": -3.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-22",
+"description": "Legami",
+"amount": -13.05,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-22",
+"description": "Transfer to NICOLETA PERJU",
+"amount": -2.0,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-22",
+"description": "Casina Esedra",
+"amount": -16.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-22",
+"description": "Transfer from MARIA DONNARUMMA",
+"amount": 8.0,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-23",
+"description": "Esselunga",
+"amount": -44.73,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-23",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-23",
+"description": "Magazzini Gabrielli SP A.",
+"amount": -3.67,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-23",
+"description": "Signorvino",
+"amount": -20.2,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-23",
+"description": "McDonald's",
+"amount": -10.99,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-23",
+"description": "Ticket China",
+"amount": -812.11,
+"category": "Travel",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-24",
+"description": "Baccari Luca",
+"amount": -5.5,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-24",
+"description": "Apple Pay deposit by *8778",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-24",
+"description": "Amazon",
+"amount": -36.98,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-24",
+"description": "Sara Internet",
+"amount": 10.0,
+"category": "Internet",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-05-24",
+"description": "Revolut",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-24",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-25",
+"description": "Esselunga",
+"amount": -60.04,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-25",
+"description": "Iva back",
+"amount": 40.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-05-25",
+"description": "Deda",
+"amount": 50.0,
+"category": "Other",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-05-25",
+"description": "Ogi kurs",
+"amount": -250.0,
+"category": "Other",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-05-25",
+"description": "Main Shop",
+"amount": -20.14,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-25",
+"description": "ODStore",
+"amount": -9.34,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-25",
+"description": "Just Eat",
+"amount": -21.97,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-26",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-26",
+"description": "Cinese",
+"amount": -11.6,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-05-26",
+"description": "Apple Pay deposit by *8778",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-26",
+"description": "Tabacchi Piazza Istria",
+"amount": -9.5,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-27",
+"description": "Salary May",
+"amount": 1704.35,
+"category": "Salary",
+"type": "Income",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-27",
+"description": "Bird",
+"amount": -2.44,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-27",
+"description": "McDonald's",
+"amount": -10.74,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-27",
+"description": "Pam Panorama",
+"amount": -2.7,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-28",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-28",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-28",
+"description": "Apple Pay deposit by *8778",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-28",
+"description": "50 Kal\u00f2",
+"amount": -66.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-29",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-05-29",
+"description": "Exchanged to RSD",
+"amount": -1.72,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-29",
+"description": "Moccia",
+"amount": -2.6,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-29",
+"description": "Cacio e pepe",
+"amount": -14.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-29",
+"description": "Transfer to NICOLETA PERJU",
+"amount": -13.5,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-29",
+"description": "Apple Pay deposit by *8778",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-29",
+"description": "Magazzini Gabrielli SP A,",
+"amount": -23.09,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-30",
+"description": "Baccari Luca",
+"amount": -5.5,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-30",
+"description": "Gympass",
+"amount": -79.99,
+"category": "Gym",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-30",
+"description": "Itna S,r,l,s,",
+"amount": -14.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-31",
+"description": "Burger King",
+"amount": -15.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-31",
+"description": "Transfer to JANA MILOVANOVIC",
+"amount": -20.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-31",
+"description": "Castroni",
+"amount": -2.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-31",
+"description": "Magazzini Gabrielli SP A,",
+"amount": -7.45,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-31",
+"description": "Transfer from JANA MILOVANOVIC",
+"amount": 20.0,
+"category": "Tabacchi",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-05-31",
+"description": "Tabacchi Piazza Istria",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-05-31",
+"description": "Negresco",
+"amount": -16.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-01",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-01",
+"description": "Transfer",
+"amount": 32.59,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-06-01",
+"description": "Buoni Pasto Ricarica",
+"amount": 152.0,
+"category": "Salary",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-06-01",
+"description": "Jana Zyn",
+"amount": -20.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-06-01",
+"description": "Rent Giugno",
+"amount": -550.0,
+"category": "Rent",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-06-01",
+"description": "Satispay Europe S,A,",
+"amount": -32.59,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-01",
+"description": "Apple Pay deposit by *8778",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-01",
+"description": "Claude,ai",
+"amount": -6.1,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-01",
+"description": "Magazzini Gabrielli SP A,",
+"amount": -8.69,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-02",
+"description": "Bar Civico 4",
+"amount": -9.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-02",
+"description": "McDonald's",
+"amount": -11.09,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-02",
+"description": "McDonald's",
+"amount": -8.3,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-02",
+"description": "Lime",
+"amount": -3.7,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-02",
+"description": "Just Eat",
+"amount": -21.12,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-03",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-03",
+"description": "Ogi karta voz",
+"amount": 7.0,
+"category": "Transportation",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-06-03",
+"description": "Exchanged to RSD",
+"amount": -7.0,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-03",
+"description": "Exchanged to EUR",
+"amount": 7.08,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-03",
+"description": "Trenitalia",
+"amount": -8.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-03",
+"description": "Apple Pay deposit by *8778",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-03",
+"description": "Just Eat",
+"amount": -22.56,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-04",
+"description": "Esselunga",
+"amount": -19.08,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-04",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-04",
+"description": "Cacio e pepe",
+"amount": -13.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-05",
+"description": "Cacio e pepe",
+"amount": -13.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-05",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-05",
+"description": "Frutta E Verdura Simone",
+"amount": -1.8,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-06",
+"description": "Fee",
+"amount": -79.0,
+"category": "NT Fee",
+"type": "Expense",
+"account": "NT Account"
+},
+{
+"date": "2026-06-06",
+"description": "Balance rewards",
+"amount": 45.63,
+"category": "NT Balance Rewards",
+"type": "Income",
+"account": "NT Account"
+},
+{
+"date": "2026-06-06",
+"description": "Transfer",
+"amount": -900.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "NT Account"
+},
+{
+"date": "2026-06-06",
+"description": "Transfer",
+"amount": 900.0,
+"category": "Transfer",
+"type": "Income",
+"account": "NT Card"
+},
+{
+"date": "2026-06-06",
+"description": "Transfer",
+"amount": -100.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-06",
+"description": "Idraulico",
+"amount": -40.0,
+"category": "Utilities",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-06-06",
+"description": "Gelateria",
+"amount": -3.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-06",
+"description": "Chopsticks Parioli",
+"amount": -29.65,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-06",
+"description": "Esselunga",
+"amount": -5.18,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-06",
+"description": "Apple Pay deposit by *8778",
+"amount": 100.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-06",
+"description": "Risparmio Casa",
+"amount": -9.27,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-06",
+"description": "Visioni",
+"amount": -7.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-07",
+"description": "Trenitalia",
+"amount": -3.6,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-07",
+"description": "Lidl",
+"amount": -12.91,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-07",
+"description": "Trenitalia",
+"amount": -3.6,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-07",
+"description": "Transfer to NICOLA COSTANTINI",
+"amount": -13.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-07",
+"description": "Transfer to NICOLA COSTANTINI",
+"amount": -2.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-07",
+"description": "Bar Della Stazione Di A",
+"amount": -4.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-08",
+"description": "Ricarica Satispay",
+"amount": 6.58,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-06-08",
+"description": "Satispay Europe S,A,",
+"amount": -6.58,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-09",
+"description": "Sano Lab",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-09",
+"description": "Pam Local",
+"amount": -35.18,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-09",
+"description": "Itaglia Parrucchieri Uomo",
+"amount": -18.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-10",
+"description": "Transfer",
+"amount": -200.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-10",
+"description": "Rituals",
+"amount": -49.9,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-10",
+"description": "Sfizi di Pizza",
+"amount": -9.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-10",
+"description": "Esselunga",
+"amount": -5.09,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-10",
+"description": "iliad",
+"amount": -9.99,
+"category": "Phone",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-10",
+"description": "Moccia",
+"amount": -4.6,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-10",
+"description": "Apple Pay deposit by *8778",
+"amount": 200.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-10",
+"description": "Roma Termini",
+"amount": -9.9,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-10",
+"description": "UNIQLO",
+"amount": -184.5,
+"category": "Clothes",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-10",
+"description": "Lime",
+"amount": -0.74,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-10",
+"description": "Amazon Prime",
+"amount": -2.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-11",
+"description": "Transfer",
+"amount": -200.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-11",
+"description": "Apple Pay deposit by *8778",
+"amount": 200.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-11",
+"description": "McDonald's",
+"amount": -9.29,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-11",
+"description": "Pam Panorama",
+"amount": -2.7,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-11",
+"description": "Tabacchi Roma",
+"amount": -7.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-11",
+"description": "Trenitalia",
+"amount": -14.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-11",
+"description": "Hang Zhou da Sonia",
+"amount": -28.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-12",
+"description": "Lime",
+"amount": -0.8,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-12",
+"description": "McDonald\u2019s",
+"amount": -15.6,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-12",
+"description": "Supermarche",
+"amount": -23.1,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-12",
+"description": "Aerodrom",
+"amount": -14.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-12",
+"description": "Mne 95022674moneynet S",
+"amount": -1.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-12",
+"description": "Aldeasa",
+"amount": -10.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-13",
+"description": "Spootnik",
+"amount": -28.0,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "Metro Paris",
+"amount": -2.55,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "Drinks Irina I Ana",
+"amount": -42.0,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "Metro Paris",
+"amount": -2.55,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "McDonald\u2019s",
+"amount": -17.9,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "Metro Paris",
+"amount": -2.55,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "Metro Paris",
+"amount": -2.55,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "Dorucak",
+"amount": -24.2,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-13",
+"description": "Bird",
+"amount": -4.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Vodica",
+"amount": -2.8,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Metro Paris",
+"amount": -2.55,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Rucak",
+"amount": -213.5,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Suveniri",
+"amount": -7.9,
+"category": "Gifts",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Metro Paris",
+"amount": -2.55,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Izlozba",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Metro Paris",
+"amount": -2.55,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Caffe Simona",
+"amount": -8.6,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Terea France",
+"amount": -10.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Lime",
+"amount": -2.5,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Lime",
+"amount": -3.3,
+"category": "Transportation",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-06-14",
+"description": "Dott",
+"amount": -9.4,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Rucak aleksandra",
+"amount": 36.0,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Rucak jovana",
+"amount": 42.0,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Rucak anastasija",
+"amount": 46.5,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Rucak marko",
+"amount": 41.0,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Kafa jovana",
+"amount": -6.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Taksi aleskandra",
+"amount": -6.75,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-14",
+"description": "Apple music",
+"amount": -3.99,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-15",
+"description": "Ricarica Satispay",
+"amount": 43.27,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-06-15",
+"description": "Exchanged to RSD",
+"amount": -1.0,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-16",
+"description": "Satispay Europe S,A,",
+"amount": -43.27,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-17",
+"description": "Svappo",
+"amount": -9.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-17",
+"description": "Pam Panorama",
+"amount": -4.65,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-17",
+"description": "Farmacia Istria Dott Ssa",
+"amount": -15.5,
+"category": "Health",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-17",
+"description": "Riccardo Taliani Banqueting",
+"amount": -4.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-17",
+"description": "Conad",
+"amount": -9.61,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-18",
+"description": "Foorban",
+"amount": -2.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-19",
+"description": "Amazon",
+"amount": -22.28,
+"category": "Clothes",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-19",
+"description": "Moccia",
+"amount": -2.1,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-19",
+"description": "Amazon",
+"amount": -12.44,
+"category": "Clothes",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-19",
+"description": "Pam Panorama",
+"amount": -4.65,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-20",
+"description": "Todis",
+"amount": -22.64,
+"category": "Groceries",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-20",
+"description": "Transfer to NICOLA COSTANTINI",
+"amount": -20.0,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-20",
+"description": "Freenow",
+"amount": -18.65,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-20",
+"description": "House Of Frogs",
+"amount": -6.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-20",
+"description": "Amazon",
+"amount": -27.98,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-20",
+"description": "Transfer from NICOLA COSTANTINI",
+"amount": 8.86,
+"category": "Transportation",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-21",
+"description": "Amazon",
+"amount": -22.49,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-21",
+"description": "Amazon",
+"amount": 12.44,
+"category": "Clothes",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-21",
+"description": "Uber",
+"amount": -17.71,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-21",
+"description": "Tabaccheria e di Pi\u00f9,,, di Vannozzi Annarita",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-21",
+"description": "Transfer from ANA BULAJIC",
+"amount": 12.1,
+"category": "Going out",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-22",
+"description": "Defacto Srls",
+"amount": -9.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-22",
+"description": "Alexanderplatz Jazz Club",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-22",
+"description": "Magazzini Gabrielli SP A,",
+"amount": -3.25,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-23",
+"description": "Gympass",
+"amount": -79.99,
+"category": "Gym",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-23",
+"description": "Transfer",
+"amount": -200.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-23",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-23",
+"description": "Satispay Europe S,A,",
+"amount": -10.6,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-23",
+"description": "Apple Pay deposit by *8778",
+"amount": 200.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-24",
+"description": "Moccia",
+"amount": -2.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-24",
+"description": "iliad",
+"amount": -21.99,
+"category": "Internet",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-24",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-24",
+"description": "Itaglia Parrucchieri Uomo",
+"amount": -18.0,
+"category": "Cosmetics",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-25",
+"description": "Karte prevoz gradski",
+"amount": -21.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-06-25",
+"description": "Violante",
+"amount": -3.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-25",
+"description": "Violante",
+"amount": -3.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-26",
+"description": "Salary June",
+"amount": 2819.26,
+"category": "Salary",
+"type": "Income",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-26",
+"description": "Itinere",
+"amount": -5.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-26",
+"description": "McDonald's",
+"amount": -1.9,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-27",
+"description": "Kafa",
+"amount": -2.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-06-27",
+"description": "Sippic Funicolare Di Capri",
+"amount": -7.2,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-27",
+"description": "Grotta Azzurra",
+"amount": -8.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-27",
+"description": "Gelateria Porto Salvo",
+"amount": -5.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-27",
+"description": "Caff\u00e8 Manari",
+"amount": -12.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-28",
+"description": "Trenitalia",
+"amount": -97.5,
+"category": "Transportation",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-06-29",
+"description": "McDonald\u2019s",
+"amount": -3.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-06-29",
+"description": "Bounce",
+"amount": -6.7,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-29",
+"description": "Bf Marittimo S,",
+"amount": -4.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-29",
+"description": "Amazon",
+"amount": -8.9,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-29",
+"description": "Bar Santa Lucia",
+"amount": -6.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-29",
+"description": "Sippic Funicolare Di Capri",
+"amount": -2.4,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-30",
+"description": "Sara Internet Jun",
+"amount": 12.0,
+"category": "Internet",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-06-30",
+"description": "Bird",
+"amount": -3.51,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-30",
+"description": "Trianon Borgo Pio Sr",
+"amount": -28.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-30",
+"description": "Mamo S,a,s,di Mazzeo Piet",
+"amount": -6.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-30",
+"description": "McDonald's",
+"amount": -8.49,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-30",
+"description": "Satispay Europe S,A,",
+"amount": -5.7,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-06-30",
+"description": "Tabacchi Piazza Istria",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-01",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-01",
+"description": "Portafoglio",
+"amount": -67.99,
+"category": "Gifts",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-07-01",
+"description": "Edenred Welfare",
+"amount": 1000.0,
+"category": "Salary",
+"type": "Income",
+"account": "Edenred Welfare"
+},
+{
+"date": "2026-07-01",
+"description": "Poste Italiane",
+"amount": -12.81,
+"category": "Administrative",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-01",
+"description": "DG Produzioni",
+"amount": -5.2,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-01",
+"description": "DG Produzioni",
+"amount": -20.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-01",
+"description": "Exchanged to EUR",
+"amount": 0.3,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-01",
+"description": "Greenheart Linkedin",
+"amount": 152.0,
+"category": "Other",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-01",
+"description": "Greenheart Linkedin",
+"amount": 79.99,
+"category": "Other",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-06-16",
+"description": "Pizza",
+"amount": -13.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-17",
+"description": "Foorban",
+"amount": -9.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-18",
+"description": "Cinese",
+"amount": -12.6,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-22",
+"description": "Transfer",
+"amount": 10.6,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-06-23",
+"description": "Cinese",
+"amount": -13.7,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-06-29",
+"description": "Transfer",
+"amount": 5.7,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-07-01",
+"description": "Esselunga",
+"amount": -26.1,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-01",
+"description": "Buoni Pasto Ricarica",
+"amount": 230.0,
+"category": "Salary",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-07-01",
+"description": "Balance rewards",
+"amount": 36.36,
+"category": "NT Balance Rewards",
+"type": "Income",
+"account": "NT Account"
+},
+{
+"date": "2026-07-01",
+"description": "Rent Luglio",
+"amount": -550.0,
+"category": "Rent",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-07-07",
+"description": "Nicola Laurea",
+"amount": -400.0,
+"category": "Gifts",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-07-06",
+"description": "Coffee App",
+"amount": -4.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-07-02",
+"description": "Transfer from LUCIA GIULIA MACCHIAROLA",
+"amount": 40.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-02",
+"description": "Transfer from LUCA BUCCI",
+"amount": 30.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-02",
+"description": "Transfer from ANASTASIJA KONCAREVIC",
+"amount": 10.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-02",
+"description": "Payment from DEFENDI FRANCESCA",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Apple Pay deposit by *****",
+"amount": 30.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Apple Pay deposit by *****",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Transfer from ELLINA BOZOIAN",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Transfer from SARA LUISA COIOCARU",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Apple Pay deposit by *****",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Moccia",
+"amount": -2.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Transfer from ELISA BELLEMO",
+"amount": 25.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "laESSE",
+"amount": -32.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Tiger Italia",
+"amount": -2.0,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Transfer from MARA DAMJANOVIC",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-04",
+"description": "Transfer from VALENTINA ABBONDANZA",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-04",
+"description": "Transfer to JOVANA MIJALKOVIC",
+"amount": -12.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-04",
+"description": "Payment from POPOVIC MARKO ANTONIJE",
+"amount": 15.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-04",
+"description": "To Enel Energia S,p,A,",
+"amount": -54.25,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-05",
+"description": "P2P Personal Payments",
+"amount": -5.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-05",
+"description": "Transfer from MARA DAMJANOVIC",
+"amount": 15.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-06",
+"description": "Parcheggio Castello S,",
+"amount": -4.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-06",
+"description": "Amazon",
+"amount": -9.99,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-06",
+"description": "Baccari Luca",
+"amount": -9.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-06",
+"description": "Transfer from MARTA JEREMIC",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-06",
+"description": "Todis",
+"amount": -14.8,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-06",
+"description": "Pansera Francesco Giusep",
+"amount": -4.5,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-06",
+"description": "Payment from DJORDJIJE GRUPKOVI",
+"amount": 27.0,
+"category": "Utilities",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-07",
+"description": "Bar Viminale",
+"amount": -1.2,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-07",
+"description": "Satispay Europe S,A,",
+"amount": -8.18,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-07",
+"description": "Transfer to LUCIA GIULIA MACCHIAROLA",
+"amount": -40.0,
+"category": "Gifts",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-07",
+"description": "Transfer from LUCA BUCCI",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Transfer from ELLINA BOZOIAN",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Transfer from ELISA BELLEMO",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Transfer from SARA LUISA COIOCARU",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Transfer from MARA DAMJANOVIC",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Transfer from VALENTINA ABBONDANZA",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Baccari Luca",
+"amount": -10.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Apple Pay deposit by *****",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-08",
+"description": "Apple Pay deposit by *****",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-09",
+"description": "Transfer from LOVRO KALAUZ",
+"amount": 5.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-10",
+"description": "iliad",
+"amount": -9.99,
+"category": "Phone",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-10",
+"description": "Bird",
+"amount": -2.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-10",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-10",
+"description": "Pam Panorama",
+"amount": -3.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-10",
+"description": "Magazzini Gabrielli SP A,",
+"amount": -8.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-10",
+"description": "Lime",
+"amount": -6.92,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-11",
+"description": "Treebar",
+"amount": -20.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-11",
+"description": "Amazon Prime",
+"amount": -2.49,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-10",
+"description": "Pam Panorama",
+"amount": -4.9,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-03",
+"description": "Deda",
+"amount": 50.0,
+"category": "Salary",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-07-11",
+"description": "Reconciliation Cash",
+"amount": 8.05,
+"category": "Salary",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-07-05",
+"description": "NT Fee",
+"amount": -79.0,
+"category": "NT Fee",
+"type": "Expense",
+"account": "NT Account"
+},
+{
+"date": "2026-07-11",
+"description": "Flights Eindhoven",
+"amount": -164.0,
+"category": "Travel",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-11",
+"description": "Eindhoven - Delft Treno",
+"amount": -15.6,
+"category": "Travel",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-11",
+"description": "Delft - Eindhoven Treno",
+"amount": -26.0,
+"category": "Travel",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-14",
+"description": "Withdrawal",
+"amount": -40.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-14",
+"description": "Withdrawal",
+"amount": 40.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-07-14",
+"description": "Mina Cvece",
+"amount": -30.0,
+"category": "Gifts",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-07-02",
+"description": "Cinese",
+"amount": -12.6,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-04",
+"description": "Esselunga",
+"amount": -3.48,
+"category": null,
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-06",
+"description": "Topup",
+"amount": 8.18,
+"category": null,
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-07-06",
+"description": "Pizza",
+"amount": -15.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-09",
+"description": "Sano",
+"amount": -11.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-10",
+"description": "Cinese",
+"amount": -12.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-13",
+"description": "Topup",
+"amount": 9.3,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-07-14",
+"description": "Cinese",
+"amount": -14.6,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-15",
+"description": "Pizza",
+"amount": -10.1,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-03",
+"description": "Sano",
+"amount": -12.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-19",
+"description": "Terea",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Cash"
+},
+{
+"date": "2026-07-12",
+"description": "Exchanged to RSD",
+"amount": -2.61,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-12",
+"description": "Baccari Luca",
+"amount": -5.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-13",
+"description": "Bird",
+"amount": -4.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-13",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-13",
+"description": "Magazzini Gabrielli SP A.",
+"amount": -20.93,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-14",
+"description": "Satispay Europe S.A.",
+"amount": -9.3,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-14",
+"description": "Apple",
+"amount": -3.99,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-14",
+"description": "Moccia",
+"amount": -3.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-15",
+"description": "Tabacchi Roma",
+"amount": -7.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-15",
+"description": "Ex Galleria",
+"amount": -11.1,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-16",
+"description": "Mooney's",
+"amount": -36.5,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-16",
+"description": "CLAUDE",
+"amount": -21.96,
+"category": "Subscriptions",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-17",
+"description": "Tabacchi Roma",
+"amount": -7.5,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-18",
+"description": "Exchanged to CNY",
+"amount": -0.13,
+"category": "Other",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-18",
+"description": "Trenitalia",
+"amount": -3.6,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-18",
+"description": "Rossopomodoro",
+"amount": -5.9,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-18",
+"description": "Trenitalia",
+"amount": -3.6,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-18",
+"description": "Durazzi Veronica",
+"amount": -10.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-18",
+"description": "Transfer to NICOLA COSTANTINI",
+"amount": -13.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Apple Pay deposit by *8778",
+"amount": 500.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "trip.com",
+"amount": -288.08,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "trip.com",
+"amount": -46.26,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "trip.com",
+"amount": -83.56,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Apple Pay deposit by *8778",
+"amount": 500.0,
+"category": "Transfer",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "trip.com",
+"amount": -164.47,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "trip.com",
+"amount": -184.58,
+"category": "Travel",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Nicola back",
+"amount": 144.04,
+"category": "Travel",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Nicola back",
+"amount": 23.13,
+"category": "Travel",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Nicola back",
+"amount": 41.78,
+"category": "Travel",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Nicola back",
+"amount": 82.24,
+"category": "Travel",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Nicola back",
+"amount": 92.29,
+"category": "Travel",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Amazon",
+"amount": -27.49,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-19",
+"description": "Pinguino",
+"amount": -183.48,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-17",
+"description": "Sano",
+"amount": -10.0,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-17",
+"description": "Esselunga",
+"amount": -4.24,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-18",
+"description": "Mamo",
+"amount": -3.5,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-19",
+"description": "Lidl",
+"amount": -58.3,
+"category": "Groceries",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-18",
+"description": "Transfer",
+"amount": -1000.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-07-27",
+"description": "Transfer",
+"amount": 100.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-07-27",
+"description": "Deda",
+"amount": 20.0,
+"category": "Gifts",
+"type": "Income",
+"account": "Cash"
+},
+{
+"date": "2026-07-27",
+"description": "Salary July",
+"amount": 1610.19,
+"category": "Salary",
+"type": "Income",
+"account": "Intesa SanPaolo"
+},
+{
+"date": "2026-07-27",
+"description": "Transfer",
+"amount": -602.89,
+"category": "Transfer",
+"type": "Expense",
+"account": "NT Account"
+},
+{
+"date": "2026-07-27",
+"description": "Transfer",
+"amount": 602.89,
+"category": "Transfer",
+"type": "Income",
+"account": "NT Card"
+},
+{
+"date": "2026-07-22",
+"description": "Transfer",
+"amount": -870.0,
+"category": "Transfer",
+"type": "Expense",
+"account": "NT Account"
+},
+{
+"date": "2026-07-22",
+"description": "Transfer",
+"amount": 870.0,
+"category": "Transfer",
+"type": "Income",
+"account": "NT Card"
+},
+{
+"date": "2026-07-22",
+"description": "McDonalds",
+"amount": -17.79,
+"category": "Going out",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-23",
+"description": "Transfer to UniCredit",
+"amount": -617.92,
+"category": "Transfer",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-23",
+"description": "Transfer to UniCredit",
+"amount": -372.5,
+"category": "Transfer",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-24",
+"description": "Adidas",
+"amount": -123.65,
+"category": "Clothes",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-24",
+"description": "Mona",
+"amount": -46.92,
+"category": "Clothes",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-26",
+"description": "Idea Zlatibor",
+"amount": -11.05,
+"category": "Groceries",
+"type": "Expense",
+"account": "NT Card"
+},
+{
+"date": "2026-07-24",
+"description": "Transfer",
+"amount": 349.96,
+"category": "Transfer",
+"type": "Income",
+"account": "UniCredit"
+},
+{
+"date": "2026-07-24",
+"description": "Transfer",
+"amount": 587.44,
+"category": "Transfer",
+"type": "Income",
+"account": "UniCredit"
+},
+{
+"date": "2026-07-25",
+"description": "Transfer",
+"amount": -121.91,
+"category": "Gifts",
+"type": "Expense",
+"account": "UniCredit"
+},
+{
+"date": "2026-07-27",
+"description": "FX",
+"amount": -1.45,
+"category": "Gifts",
+"type": "Expense",
+"account": "UniCredit"
+},
+{
+"date": "2026-08-01",
+"description": "Rent August",
+"amount": -550.0,
+"category": "Rent",
+"type": "Expense",
+"account": "Cash Savings"
+},
+{
+"date": "2026-07-21",
+"description": "Cinese",
+"amount": -11.8,
+"category": "Going out",
+"type": "Expense",
+"account": "Satispay"
+},
+{
+"date": "2026-07-20",
+"description": "Ricarica Satispay",
+"amount": 32.74,
+"category": "Transfer",
+"type": "Income",
+"account": "Satispay"
+},
+{
+"date": "2026-07-20",
+"description": "Luca Baccari Tabacchi",
+"amount": -6.0,
+"category": "Tabacchi",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-20",
+"description": "Trenitalia",
+"amount": -14.0,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-20",
+"description": "iliad",
+"amount": -21.99,
+"category": "Internet",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-20",
+"description": "Magazzini Gabrielli SP A,",
+"amount": -10.6,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-20",
+"description": "Transfer to NICOLA COSTANTINI",
+"amount": -10.18,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-20",
+"description": "Transfer to NICOLA COSTANTINI",
+"amount": -7.22,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-21",
+"description": "Satispay Europe S,A,",
+"amount": -32.74,
+"category": "Transfer",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-22",
+"description": "Bird",
+"amount": -5.24,
+"category": "Transportation",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-22",
+"description": "To Enel Energia S,p,A,",
+"amount": -67.19,
+"category": "Utilities",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-22",
+"description": "Moccia",
+"amount": -2.1,
+"category": "Going out",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-22",
+"description": "Vip mobile d,o,o,",
+"amount": -6.87,
+"category": "Phone",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-24",
+"description": "Payment from DJORDJIJE GRUPKOVI",
+"amount": 34.0,
+"category": "Utilities",
+"type": "Income",
+"account": "Revolut"
+},
+{
+"date": "2026-07-27",
+"description": "Maxi",
+"amount": -16.8,
+"category": "Groceries",
+"type": "Expense",
+"account": "Revolut"
+},
+{
+"date": "2026-07-27",
+"description": "Dr,Max",
+"amount": -29.61,
+"category": "Health",
+"type": "Expense",
+"account": "Revolut"
+}
+]

@@ -57,7 +57,11 @@ export function TransactionsTable({
                     <span className="font-medium text-[var(--text-primary)]">
                       {t.merchant ?? t.normalizedDescription ?? t.originalDescription}
                     </span>
-                    {t.transactionType === "TRANSFER" && <ArrowLeftRight size={12} className="text-[var(--text-muted)]" />}
+                    {t.transferId && (
+                      <span title="Linked transfer">
+                        <ArrowLeftRight size={12} className="text-[var(--text-muted)]" />
+                      </span>
+                    )}
                     {t.recurringSeriesId && <Repeat size={12} className="text-[var(--text-muted)]" />}
                   </div>
                   <p className="text-xs text-[var(--text-muted)] sm:hidden">

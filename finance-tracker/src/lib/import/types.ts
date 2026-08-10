@@ -16,6 +16,7 @@ export type ColumnRole =
   | "currency"
   | "balance"
   | "referenceId"
+  | "category"
   | "ignore";
 
 export const COLUMN_ROLE_LABELS: Record<ColumnRole, string> = {
@@ -29,6 +30,7 @@ export const COLUMN_ROLE_LABELS: Record<ColumnRole, string> = {
   currency: "Currency",
   balance: "Balance",
   referenceId: "Reference / ID",
+  category: "Category",
   ignore: "Ignore",
 };
 
@@ -65,6 +67,7 @@ export interface CandidateTransaction {
   currency: string;
   externalId: string | null;
   balanceHint: number | null; // minor units, if a balance column was present
+  categoryName: string | null; // from a mapped category column, if the source file already categorizes rows
 }
 
 export interface AnalyzeResult {

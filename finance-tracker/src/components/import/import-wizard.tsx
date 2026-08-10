@@ -17,7 +17,7 @@ interface AccountOption {
   currency: string;
 }
 
-const ROLES: ColumnRole[] = ["date", "valueDate", "description", "merchant", "debit", "credit", "amount", "currency", "balance", "referenceId", "ignore"];
+const ROLES: ColumnRole[] = ["date", "valueDate", "description", "merchant", "debit", "credit", "amount", "currency", "balance", "referenceId", "category", "ignore"];
 
 type Step = "upload" | "mapping" | "review" | "result";
 

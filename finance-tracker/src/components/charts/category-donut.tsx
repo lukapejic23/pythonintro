@@ -53,17 +53,17 @@ export function CategoryDonut({ data, currency }: { data: DonutDatum[]; currency
           </PieChart>
         </ResponsiveContainer>
       </div>
-      <ul className="flex-1 space-y-1.5">
+      <ul className="min-w-0 flex-1 space-y-1.5">
         {chartData.map((d) => (
           <li key={d.id} className="flex items-center justify-between gap-3 text-sm">
-            <span className="flex items-center gap-2 text-[var(--text-secondary)]">
+            <span className="flex min-w-0 items-center gap-2 text-[var(--text-secondary)]">
               <span
                 className="h-2.5 w-2.5 shrink-0 rounded-full"
                 style={{ background: d.id === "__other__" ? "var(--text-muted)" : colorForCategory(d.id) }}
               />
-              {d.name}
+              <span className="truncate">{d.name}</span>
             </span>
-            <span className="tabular-nums text-[var(--text-primary)]">
+            <span className="shrink-0 whitespace-nowrap tabular-nums text-[var(--text-primary)]">
               {formatMoney(d.amount, currency)}
               <span className="ml-1.5 text-xs text-[var(--text-muted)]">
                 {total > 0 ? Math.round((d.amount / total) * 100) : 0}%
